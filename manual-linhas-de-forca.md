@@ -53,14 +53,16 @@ Gerar Arquivo de Carta para o Brasil
 O arquivo "dados-magneticos.pdf" é gerado e automaticamente realizado
 uma cópia (download). A carta magnética é gerada para todo o território
 brasileiro e para a data escolhida pelo usuário. Ver o exemplo abaixo:
-![Imagem](assets/linhas-de-forca/linhas-de-forca-ajuda-1.png)
+
+<p align="center"><img src="assets/linhas-de-forca/linhas-de-forca-ajuda-1.png" alt="Imagem" /></p>
 
 Dados Magnético por Data e Local
 A função deste botão é gerar todos os parâmetros do Campo Magnético
     para um determinado local definido pelo usuário. São eles: Declinação (D),
     Inclinação (I), Intensidade horizontal (H), as componentes Norte (X), Leste (Y) e Vertical (Z),
     a Intensidade Total (F) e a Variação Secular desses parâmetros. Ver exemplo a seguir:
-![Imagem](assets/linhas-de-forca/linhas-de-forca-ajuda-2.png)
+
+<p align="center"><img src="assets/linhas-de-forca/linhas-de-forca-ajuda-2.png" alt="Imagem" /></p>
 
 ### Vento Solar
 O programa também permite ao usuário realizar uma simulação do Vento Solar e

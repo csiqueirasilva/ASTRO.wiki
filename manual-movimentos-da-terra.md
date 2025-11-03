@@ -7,7 +7,8 @@ Os movimentos da Terra mais conhecidos popularmente e estudados no ensino fundam
     torno do Sol) e de rotação (em torno do seu próprio eixo). Mas existe outros dois
     importantes movimentos: Precessão dos Equinócios e Nutação.
 ##### Precessão dos Equinócios
-![Imagem](assets/movimentos-da-terra/precessao.jpg)
+
+<p align="center"><img src="assets/movimentos-da-terra/precessao.jpg" alt="Imagem" /></p>
 
 O movimento de Precessão recebe esse nome porque antecipa o momento em que
     ocorrem os equinócios do outono e da primavera, períodos quando o número de
@@ -27,7 +28,8 @@ O movimento de precessão não tem qualquer influência sobre as estações do a
 ##### Saiba Mais
 https://pt.wikipedia.org/wiki/Precessão_dos_equinócios
 ##### Nutação
-![Imagem](assets/movimentos-da-terra/nutacao.jpg)
+
+<p align="center"><img src="assets/movimentos-da-terra/nutacao.jpg" alt="Imagem" /></p>
 
 Associado ao movimento de Precessão, o movimento de Nutação descreve
     uma figura geométrica cônica no céu. A Nutação é uma pequena oscilação periódica

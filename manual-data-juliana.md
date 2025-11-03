@@ -6,7 +6,8 @@
 A data juliana (DJ) ou dia juliano é um sistema de contagem contínua do número de
     dias sem a distinção de semanas, meses ou anos. A data juliana foi proposta em 1583
     por Joseph Justus Scaliger.
-![Imagem](assets/data-juliana/Scaliger.jpg)
+
+<p align="center"><img src="assets/data-juliana/Scaliger.jpg" alt="Imagem" /></p>
 
 Joseph Justus Scaliger (1540-1609)
 Os astrônomos utilizam a DJ como base de contagem de tempo para registrar as
@@ -22,4 +23,5 @@ https://pt.wikipedia.org/wiki/Data_juliana
 Obter a Data Juliana para o período de 1/1/2015 a 5/1/2015 às
 9h do horário local. Se o Fuso Local é de -3hs, então os seguintes dados
 devem ser fornecidos ao programa:
-![Imagem](assets/data-juliana/ajuda-data-juliana.jpg)
+
+<p align="center"><img src="assets/data-juliana/ajuda-data-juliana.jpg" alt="Imagem" /></p>

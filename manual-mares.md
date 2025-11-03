@@ -9,7 +9,8 @@ Historicamente, a previsão numérica dos níveis das marés, utilizando-se a M�
 Como mostra a figura abaixo, antes de decidir navegar por um certo local, data e hora, é necessário observar que, em qualquer instante, a profundidade (C) é igual a sondagem apresentada na Carta Náutica (D) adicionada à altura da maré (E): C=D+E
 A distância vertical (B), medida entre a quilha do navio e o fundo do mar, somada ao calado (A), dará a profundidade (C): C=B+A
 O ecobatímetro é um aparelho de sondagem, instalado na superfície do mar, que mede o intervalo de tempo decorrido entre a emissão e recepção de um sinal sonoro. Conhecido o tempo e a velocidade de propagação do sinal sonoro, calcula-se a distância.
-![Imagem](assets/mares/mares-sobre.png)
+
+<p align="center"><img src="assets/mares/mares-sobre.png" alt="Imagem" /></p>
 
 A distância (E) é fornecida pela Tábua de Maré e a distância (D) é fornecida pela Carta Náutica de cada local.
 ##### Nível de Redução (NR)

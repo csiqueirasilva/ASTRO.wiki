@@ -5,7 +5,8 @@
 #### Sistema Horizontal de Coordenadas
 O Sistema Horizontal ou altazimutal de coordenadas utiliza como plano
 fundamental o horizonte. As coordenadas horizontais são azimute e altura.
-![Imagem](assets/coordenadas-horizontais/sistema-horizontal.jpg)
+
+<p align="center"><img src="assets/coordenadas-horizontais/sistema-horizontal.jpg" alt="Imagem" /></p>
 
 Azimute (A) : é o ângulo medido sobre o horizonte do observador, no sentido
 horário (Norte-Leste-Sul-Oeste), com origem no Norte geográfico e fim no círculo
@@ -20,7 +21,8 @@ https://pt.wikipedia.org/wiki/Sistema_horizontal_de_coordenadas
 #### Distância Zenital
 É o ângulo medido sobre o círculo vertical do astro, com origem no zênite (Z) e fim
     no astro ( ). A distância zenital varia entre 0° e 180°.
-![Imagem](assets/coordenadas-horizontais/coohor.gif)
+
+<p align="center"><img src="assets/coordenadas-horizontais/coohor.gif" alt="Imagem" /></p>
 
 A Distância Zenital é determinada por: Z= 90°- h
 h (altura do astro) : é o ângulo medido sobre o círculo vertical do astro ( ), com

@@ -3,7 +3,8 @@
 ## Sobre
 
 ##### Calendário Gregoriano
-![Imagem](assets/calendario-gregoriano/Gregory_XIII.jpg)
+
+<p align="center"><img src="assets/calendario-gregoriano/Gregory_XIII.jpg" alt="Imagem" /></p>
 
 Papa Gregório XIII (1502-1585)
 Este calendário, utilizado até os dias de hoje, foi reformulado pelo Papa Gregório XIII
@@ -20,4 +21,5 @@ https://pt.wikipedia.org/wiki/Calend%C3%A1rio_gregoriano
 
 ##### Exemplo
 A partir da Data Juliana obter a Data Gregoriana.
-![Imagem](assets/calendario-gregoriano/ajuda-calendariogregoriano.gif)
+
+<p align="center"><img src="assets/calendario-gregoriano/ajuda-calendariogregoriano.gif" alt="Imagem" /></p>

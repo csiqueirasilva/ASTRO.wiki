@@ -14,8 +14,7 @@ A correção deve ser feita da seguinte forma:
 - Nos locais onde a declinação é negativa (todo o Brasil), a direção norte-sul geográfica pode ser encontrada corrigindo-se com o valor da declinação magnética e no sentido horário, a direção norte-sul magnética.
 - Nos locais onde a declinação é positiva, a direção norte-sul geográfica pode ser encontrada corrigindo-se com o valor da declinação magnética e no sentido anti-horário, a direção norte-sul magnética.
 
-<iframe class="embed-responsive-item" src="http://www.youtube.com/embed/J5bzSPJc5G8?rel=0&amp;nologo=1&amp;showinfo=0">
-</iframe>
+Link de vídeo de explicação no YouTube: https://www.youtube.com/watch?v=J5bzSPJc5G8
 
 ### Elementos do Campo Geomagnético
 #### Declinação Magnética
@@ -54,12 +53,13 @@ As imagens abaixo mostram exemplos de alguns dos resultados
     valor do ângulo é mostrado no centro do símbolo da Rosa dos Ventos. No
     caso da Intensidade ou Inclinação Magnética (imagem da direita), um
     símbolo indica o local escolhido pelo usuário.
-![Imagem](assets/magnetismo-terrestre/magnetismo-ajuda-1e2.png)
+
+<p align="center"><img src="assets/magnetismo-terrestre/magnetismo-ajuda-1e2.png" alt="Imagem" /></p>
 
 Veja abaixo um clipe que explica como encontrar o Norte Geográfico Verdadeiro a partir da
     correção da Declinação Magnética usada em uma Bússola.
-<iframe class="embed-responsive-item" src="https://www.youtube.com/embed/J5bzSPJc5G8?rel=0&amp;nologo=1&amp;showinfo=0">
-</iframe>
+
+Link de vídeo de explicação no YouTube: https://www.youtube.com/watch?v=J5bzSPJc5G8
 
 #### Data
 No calendário , a Data é alterada clicando-se sobre ela. O Ano é alterado
@@ -74,7 +74,8 @@ Esta função permite ao usuário conhecer os resultados realizando "cliques"
     com o botão esquerdo do Mouse sobre as curvas de nível ou qualquer ponto do mapa. Ao utilizar dispositivos móveis, o usuário
     poderá ver os resultados a partir do TOQUE na tela.
 São exemplos desses resultados:
-![Imagem](assets/magnetismo-terrestre/magnetismo-ajuda-3.png)
+
+<p align="center"><img src="assets/magnetismo-terrestre/magnetismo-ajuda-3.png" alt="Imagem" /></p>
 
 Em todos os resultados as coordenadas geográficas e os ângulos são expressos em
     graus (°), minutos (') e segundos (") de arco. O valor das componentes da
