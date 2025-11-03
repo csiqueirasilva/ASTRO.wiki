@@ -1,6 +1,6 @@
 # ASTRO — Wiki do Projeto
 
-Bem-vindo. Utilize o índice abaixo para navegar pelas seções, de acordo com o modelo sugerido para documentação de projetos (inf2102/PUC-Rio).
+Bem-vindo. Utilize o índice abaixo para navegar pelas seções.
 
 1. [Breve Descrição](01-Breve-Descricao.md)
 2. [Visão de Projeto](02-Visao-de-Projeto.md)

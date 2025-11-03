@@ -4,33 +4,33 @@ Os cenários a seguir ilustram usos esperados (positivos) e limitações conheci
 
 ## Elementos Terrestres
 
-- [Linhas de Força](cenarios/linhas-de-forca.md)
-- [Magnetismo Terrestre](cenarios/magnetismo-terrestre.md)
-- [Marés](cenarios/mares.md)
+- [[Cenários – Linhas de Força|cenarios-linhas-de-forca]]
+- [[Cenários – Magnetismo Terrestre|cenarios-magnetismo-terrestre]]
+- [[Cenários – Marés|cenarios-mares]]
 
 ## Esfera Celeste
 
-- [Movimentos da Terra](cenarios/movimentos-da-terra.md)
-- [Obliquidade da Eclíptica](cenarios/obliquidade-da-ecliptica.md)
-- [Ângulo Horário](cenarios/angulo-horario.md)
+- [[Cenários – Movimentos da Terra|cenarios-movimentos-da-terra]]
+- [[Cenários – Obliquidade da Eclíptica|cenarios-obliquidade-da-ecliptica]]
+- [[Cenários – Ângulo Horário|cenarios-angulo-horario]]
 
 ## Posição
 
-- [Eclipses Solar e Lunar](cenarios/eclipses.md)
-- [Equação de Kepler](cenarios/equacao-de-kepler.md)
-- [Posição da Lua](cenarios/posicao-lua.md)
-- [Posição do Sol](cenarios/posicao-sol.md)
-- [Satélites de Júpiter](cenarios/satelites-jupiter.md)
+- [[Cenários – Eclipses Solar e Lunar|cenarios-eclipses]]
+- [[Cenários – Equação de Kepler|cenarios-equacao-de-kepler]]
+- [[Cenários – Posição da Lua|cenarios-posicao-lua]]
+- [[Cenários – Posição do Sol|cenarios-posicao-sol]]
+- [[Cenários – Satélites de Júpiter|cenarios-satelites-jupiter]]
 
 ## Transformação de Coordenadas
 
-- [Coordenadas Eclípticas](cenarios/coordenadas-eclipticas.md)
-- [Coordenadas Equatoriais](cenarios/coordenadas-equatoriais.md)
-- [Coordenadas Galácticas](cenarios/coordenadas-galacticas.md)
-- [Coordenadas Horizontais](cenarios/coordenadas-horizontais.md)
-- [Coordenadas Supergalácticas](cenarios/coordenadas-supergalacticas.md)
+- [[Cenários – Coordenadas Eclípticas|cenarios-coordenadas-eclipticas]]
+- [[Cenários – Coordenadas Equatoriais|cenarios-coordenadas-equatoriais]]
+- [[Cenários – Coordenadas Galácticas|cenarios-coordenadas-galacticas]]
+- [[Cenários – Coordenadas Horizontais|cenarios-coordenadas-horizontais]]
+- [[Cenários – Coordenadas Supergalácticas|cenarios-coordenadas-supergalacticas]]
 
 ## Transformação de Datas
 
-- [Calendário Gregoriano](cenarios/calendario-gregoriano.md)
-- [Data Juliana](cenarios/data-juliana.md)
+- [[Cenários – Calendário Gregoriano|cenarios-calendario-gregoriano]]
+- [[Cenários – Data Juliana|cenarios-data-juliana]]
