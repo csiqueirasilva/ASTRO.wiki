@@ -1,7 +1,7 @@
 # Cenários – Magnetismo Terrestre
 
 ## Cenário Positivo
-Um professor pede aos alunos que comparem declinação e intensidade em diferentes capitais. Eles ajustam a data, clicam no mapa e anotam os valores mostrados no painel.
+Durante a semana de ciência, alunos do 9.º ano comparam declinação e intensidade magnética em capitais brasileiras. Eles ajustam a data, clicam em pontos específicos do mapa e registram não apenas os valores, mas também as unidades exibidas (graus e nano Tesla). O professor complementa a atividade com o vídeo sobre correção da bússola.
 
 ## Cenário Negativo
-Em um dispositivo móvel antigo, o carregamento do mapa é interrompido por falta de memória e o usuário precisa reduzir o zoom ou trocar de aparelho.
+Em um tablet antigo, o navegador fecha a aba ao carregar o mapa completo de declinação por falta de memória. A equipe reduz o zoom e desativa temporariamente os painéis para aliviar o consumo, reforçando que equipamentos mais robustos oferecem melhor experiência.

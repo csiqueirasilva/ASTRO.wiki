@@ -1,7 +1,7 @@
 # Cenários – Posição do Sol
 
 ## Cenário Positivo
-Uma turma do ensino médio analisa como o nascer do Sol varia ao longo do ano. A professora abre o módulo, define a data para os solstícios e equinócios e usa os botões para alternar entre os diferentes dias. Os alunos observam a trajetória aparente e registram os ângulos exibidos no painel inferior.
+Marina, professora de geografia do ensino médio, planeja uma aula sobre as estações do ano. Na véspera ela abre o módulo Posição do Sol, configura a localização da escola e percorre os solstícios e equinócios, anotando as alturas solares exibidas no painel. Em sala, os alunos repetem o movimento e relacionam a trajetória aparente às variações de clima observadas em sua cidade.
 
 ## Cenário Negativo
-Um estudante tenta acessar o módulo em um computador antigo cujo navegador não oferece suporte a WebGL. A página exibe o aviso de falta de suporte e nenhuma cena é renderizada. Ele precisa atualizar o navegador ou mudar de equipamento.
+No laboratório de informática ainda existem computadores com navegadores antigos que não suportam WebGL. Quando um estudante tenta abrir o módulo, recebe apenas o aviso de ausência de suporte e nenhuma cena é renderizada. A equipe pedagógica agenda a atividade para um espaço com máquinas atualizadas enquanto providencia a atualização dos navegadores.

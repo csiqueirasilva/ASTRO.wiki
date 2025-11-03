@@ -1,7 +1,7 @@
 # Cenários – Posição da Lua
 
 ## Cenário Positivo
-Um clube de astronomia programa uma vigília lunar. O responsável abre o módulo, informa a data/hora prevista e configura a localização da observação. O aplicativo mostra a posição da Lua e a fase correspondente, ajudando a planejar o uso do telescópio.
+O clube de astronomia da universidade organiza uma vigília lunar. Fernanda, responsável pelo encontro, informa a data e a localização do observatório e utiliza o módulo para prever a altura e a fase da Lua durante cada hora da noite. Ela exporta as capturas de tela e monta um roteiro para os participantes acompanharem o nascer e o ápice do astro.
 
 ## Cenário Negativo
-Ao usar uma conexão instável, a atualização das efemérides falha e a página não apresenta os dados esperados. O sistema orienta a tentar novamente após estabilizar a conexão.
+Durante uma observação em campo, o grupo depende de um hotspot de celular com sinal fraco. Sem conseguir sincronizar as efemérides, o módulo permanece com dados desatualizados e não reflete a posição correta da Lua. A equipe faz anotações manuais e, ao retornar à área urbana, repete o procedimento para registrar as informações oficiais.

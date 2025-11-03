@@ -1,7 +1,7 @@
 # Cenários – Data Juliana
 
 ## Cenário Positivo
-Um professor demonstra a conversão de datas gregorianas em julianas para calcular intervalos astronômicos.
+Historiadores analisam correspondência de observatórios antigos. Ao digitar datas gregorianas registradas nas cartas, o módulo retorna os valores julianos, simplificando o cálculo de intervalos entre observações.
 
 ## Cenário Negativo
-Se o usuário insere uma data inválida (como 31/02), o sistema recusa a conversão e solicita correção.
+Quando um pesquisador tenta converter uma data inexistente, como 31 de fevereiro, o sistema recusa a entrada e destaca o campo, pois exige datas válidas para efetuar a conversão.

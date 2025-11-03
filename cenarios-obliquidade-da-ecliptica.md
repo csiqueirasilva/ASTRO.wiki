@@ -1,7 +1,7 @@
 # Cenários – Obliquidade da Eclíptica
 
 ## Cenário Positivo
-Um professor demonstra como a inclinação do eixo terrestre varia em escalas longas de tempo, usando o controle de data e os textos explicativos.
+Em um curso de climatologia, a professora Luciana demonstra como a obliquidade da eclíptica influencia a insolação em diferentes latitudes. Ela ajusta o painel de datas, lê os textos explicativos e conduz debate sobre ciclos de Milankovitch.
 
 ## Cenário Negativo
-Caso o navegador bloqueie janelas modais, o formulário de inserção de coordenadas não abre, impedindo a alteração de parâmetros.
+Alguns alunos utilizam navegadores que bloqueiam pop-ups por padrão. O modal de coordenadas não aparece e eles não conseguem alterar parâmetros até permitir a abertura de janelas, evidenciando uma dependência da configuração do navegador.

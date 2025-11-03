@@ -1,6 +1,11 @@
-# 3. Cenários de Utilização
+# 2. Visão de Projeto e Cenários de Utilização
 
-Os cenários a seguir ilustram usos esperados (positivos) e limitações conhecidas (negativos) de cada módulo do ASTRO.
+Esta seção reúne cenários que orientam tanto o design quanto o uso e a evolução do ASTRO.
+Os relatos destacam expectativas dos criadores, ajudam usuários a interpretar a experiência e sinalizam limites conhecidos.
+A abordagem segue a proposta de John Carroll para cenários de interação.
+<https://www.sciencedirect.com/science/article/pii/S0953543800000230#FIG2>
+
+Cada módulo possui um cenário positivo (uso esperado) e um cenário negativo (limitação observada), incentivando melhorias futuras.
 
 ## Elementos Terrestres
 

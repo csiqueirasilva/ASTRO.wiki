@@ -1,7 +1,7 @@
 # Cenários – Satélites de Júpiter
 
 ## Cenário Positivo
-Um astrônomo amador carrega os eventos do mês, fixa sua localização geográfica e acompanha em 3D os trânsitos e ocultações dos satélites galileanos, salvando o PDF para consulta em campo.
+Renato, astrônomo amador, pretende fotografar trânsitos de Io e Europa. Com o módulo, ele carrega os eventos do mês, fixa sua latitude e acompanha o movimento dos satélites em 3D, ativando e desativando órbitas conforme necessário. Depois gera o PDF com horários críticos e leva o roteiro para o observatório.
 
 ## Cenário Negativo
-Sem conexão com a internet, o usuário não consegue baixar a tabela anual de eventos e recebe uma mensagem de erro ao tentar carregar os dados.
+Em uma viagem para uma área remota sem internet, Renato tenta carregar novamente os dados e recebe a mensagem de erro por não conseguir baixar a tabela anual. Ele decide utilizar o PDF baixado anteriormente e registra que, para uso offline, é essencial realizar o download antecipado dos eventos.

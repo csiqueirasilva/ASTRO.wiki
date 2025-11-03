@@ -1,7 +1,7 @@
 # Cenários – Eclipses Solar e Lunar
 
 ## Cenário Positivo
-Uma estudante utiliza o módulo para compreender a geometria de um eclipse solar. Ela percorre a linha do tempo, visualiza as regiões de sombra e penumbra e identifica onde o eclipse será visível.
+Cláudio, aluno do ensino técnico, está curioso sobre o eclipse solar que ocorrerá no próximo semestre. Ele abre o módulo, navega pela linha do tempo até a data do evento e observa como a sombra percorre o globo. Ao combinar o mapa com a visualização lateral, entende por que sua cidade verá apenas um eclipse parcial e compartilha essa informação com a turma.
 
 ## Cenário Negativo
-Um usuário tenta simular um eclipse muito distante no futuro, fora do intervalo coberto pelos dados. O módulo informa que não existem informações para a data solicitada.
+Uma usuária tenta simular eclipses para datas muito distantes, além do intervalo coberto pelos modelos. O sistema exibe mensagem informando que não há dados para aquela data e sugere consultar eventos registrados. Ela anota a limitação para planejar futuras extensões do conteúdo em sala.

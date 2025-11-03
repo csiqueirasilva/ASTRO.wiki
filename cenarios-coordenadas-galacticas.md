@@ -1,7 +1,7 @@
 # Cenários – Coordenadas Galácticas
 
 ## Cenário Positivo
-Pesquisadores convertem posições equatoriais de nebulosas em coordenadas galácticas, utilizando o formulário esférico comum a todos os módulos.
+Pesquisadores de rádio-astronomia convertem posições equatoriais de nebulosas para coordenadas galácticas. O formulário entrega longitude e latitude galáctica com rapidez, permitindo correlacionar os dados com mapas de emissões de hidrogênio.
 
 ## Cenário Negativo
-Se o navegador bloquear scripts, o botão “Visualizar” não executa a conversão, demonstrando a dependência de JavaScript.
+Durante uma manutenção, as políticas de segurança do laboratório bloqueiam execução de scripts. Sem JavaScript, o botão “Visualizar” não responde e os cientistas recorrem a cálculos off-line até ajustar as permissões.

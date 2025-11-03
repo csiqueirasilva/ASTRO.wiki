@@ -1,7 +1,7 @@
 # Cenários – Coordenadas Eclípticas
 
 ## Cenário Positivo
-Uma turma compara resultados entre coordenadas eclípticas e equatoriais, alternando entradas no mesmo formulário.
+Nas aulas de astrofísica, a turma compara posições equatoriais e eclípticas do Sol e de planetas. Alternando o sistema de entrada, os alunos percebem como o formulário reutiliza os mesmos dados para produzir ângulos distintos e registram as diferenças em gráficos.
 
 ## Cenário Negativo
-Caso o usuário altere a data para fora do intervalo suportado, alguns resultados podem ficar inconsistentes, exigindo revisão.
+Ao tentar extrapolar datas muito além dos limites do modelo, alguns valores retornam inconsistentes. O professor registra a observação e explica que a ferramenta foi calibrada para intervalos específicos, incentivando documentar novas necessidades.

@@ -1,7 +1,7 @@
 # Cenários – Coordenadas Supergalácticas
 
 ## Cenário Positivo
-Alunos de astrofísica investigam posições supergalácticas de aglomerados, comparando resultados com outros sistemas fornecidos pelo módulo.
+Em um seminário de cosmologia, estudantes exploram posições supergalácticas de aglomerados catalogados. Eles inserem valores equatoriais e analisam as setas coloridas que representam os novos planos de referência, destacando estruturas em grande escala.
 
 ## Cenário Negativo
-A ausência de suporte WebGL impede a exibição das setas e traços que representam o sistema supergaláctico, limitando a experiência.
+Quando o módulo é aberto em um dispositivo sem aceleração gráfica, as setas que destacam o plano supergaláctico não aparecem. O grupo registra a limitação e prefere executar o simulador em máquinas com suporte WebGL completo.
