@@ -28,7 +28,8 @@ Além de detectar as coordenadas geográficas locais automaticamente do
     computador, este botão permite introduzir dados manualmente ou
     escolhidos a partir de uma lista (busca textual).
 Este botão permite visualizar a Lua em destaque.
-Passagem do Tempo 1
+Passagem do Tempo
+1
 A função deste botão é acelerar e desacelerar o tempo, permitindo assim a visualização
 do movimento do Sol e da Lua para vários dias contínuos, assim como a
 fração do disco lunar iluminado. O movimento também pode ser

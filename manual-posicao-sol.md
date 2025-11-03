@@ -27,7 +27,8 @@ Alterar Local e Data
 Além de detectar as coordenadas geográficas locais automaticamente do
     computador, este botão permite introduzir dados manualmente ou
     escolhidos a partir de uma lista (busca textual).
-Passagem do Tempo 1
+Passagem do Tempo
+1
 A função deste botão é acelerar e desacelerar o tempo, permitindo assim a visualização do
     movimento do Sol para vários dias contínuos. O botão muda o tom de sua cor
     quando é acionado. O movimento também pode ser interrompido a qualquer

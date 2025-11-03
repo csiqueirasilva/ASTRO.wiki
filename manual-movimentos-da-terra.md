@@ -7,6 +7,8 @@ Os movimentos da Terra mais conhecidos popularmente e estudados no ensino fundam
     torno do Sol) e de rotação (em torno do seu próprio eixo). Mas existe outros dois
     importantes movimentos: Precessão dos Equinócios e Nutação.
 ##### Precessão dos Equinócios
+![Imagem](assets/movimentos-da-terra/precessao.jpg)
+
 O movimento de Precessão recebe esse nome porque antecipa o momento em que
     ocorrem os equinócios do outono e da primavera, períodos quando o número de
     horas do dia é igual ao número de horas da noite. Assim, a cada ano, os instantes dos equinócios são
@@ -25,6 +27,8 @@ O movimento de precessão não tem qualquer influência sobre as estações do a
 ##### Saiba Mais
 https://pt.wikipedia.org/wiki/Precessão_dos_equinócios
 ##### Nutação
+![Imagem](assets/movimentos-da-terra/nutacao.jpg)
+
 Associado ao movimento de Precessão, o movimento de Nutação descreve
     uma figura geométrica cônica no céu. A Nutação é uma pequena oscilação periódica
     do eixo de rotação da Terra com um ciclo de 18,6 anos. Ela é causada pela força
@@ -47,7 +51,10 @@ Dos quatorzes movimentos conhecidos da Terra, os quatro principais podem ser
 #### Saiba mais em:
 https://pt.wikipedia.org/wiki/Movimentos_da_Terra
 #### Botões de Tela
-Nutação Precessão Translação Rotação
+Nutação
+Precessão
+Translação
+Rotação
 Ao clicar em algum desses botões a ação é realizada. O botão muda o tom de
     sua cor quando é acionado. Para fins didáticos e de percepção de cada
     movimento, pode-se ligar e desligar individualmente cada botão ou fazer

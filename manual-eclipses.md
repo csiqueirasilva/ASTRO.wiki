@@ -54,7 +54,8 @@ A sombra projetada no globo terrestre é uma composição da Umbra e Penumbra da
 #### Botões de Tela
 Alterar Data
 O botão "Alterar Data" permite escolher uma data para iniciar a busca do próximo eclipse.
-Eclipse Solar Eclipse Lunar
+Eclipse Solar
+Eclipse Lunar
 Este botão inicia a busca de eclipses solares ou lunares.
 Este botão permite visualizar o sistema Sol-Lua em destaque.
 O botão muda o tom de sua cor quando é acionado.

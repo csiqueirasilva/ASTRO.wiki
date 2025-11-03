@@ -40,7 +40,10 @@ Inserir Dados
 Permite inserir a Ascensão Reta de um corpo celeste e a Longitude Local.
     Com esses parâmetros visualiza-se o Ângulo Horário, Tempo Sideral Local
     e para o Meridiano de Greenwich.
-Nutação Precessão Translação Rotação
+Nutação
+Precessão
+Translação
+Rotação
 Ao clicar em algum desses botões a ação é realizada. O botão muda o tom de
     sua cor quando é acionado. Para fins didáticos e de percepção de cada
     movimento, pode-se ligar e desligar individualmente cada botão ou fazer

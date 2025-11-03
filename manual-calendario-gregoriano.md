@@ -3,6 +3,8 @@
 ## Sobre
 
 ##### Calendário Gregoriano
+![Imagem](assets/calendario-gregoriano/Gregory_XIII.jpg)
+
 Papa Gregório XIII (1502-1585)
 Este calendário, utilizado até os dias de hoje, foi reformulado pelo Papa Gregório XIII
 em 1582. A reforma do Calendário Juliano, proposta por Gregório XIII, foi realizada
@@ -18,3 +20,4 @@ https://pt.wikipedia.org/wiki/Calend%C3%A1rio_gregoriano
 
 ##### Exemplo
 A partir da Data Juliana obter a Data Gregoriana.
+![Imagem](assets/calendario-gregoriano/ajuda-calendariogregoriano.gif)

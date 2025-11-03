@@ -14,6 +14,9 @@ A correção deve ser feita da seguinte forma:
 - Nos locais onde a declinação é negativa (todo o Brasil), a direção norte-sul geográfica pode ser encontrada corrigindo-se com o valor da declinação magnética e no sentido horário, a direção norte-sul magnética.
 - Nos locais onde a declinação é positiva, a direção norte-sul geográfica pode ser encontrada corrigindo-se com o valor da declinação magnética e no sentido anti-horário, a direção norte-sul magnética.
 
+<iframe class="embed-responsive-item" src="http://www.youtube.com/embed/J5bzSPJc5G8?rel=0&amp;nologo=1&amp;showinfo=0">
+</iframe>
+
 ### Elementos do Campo Geomagnético
 #### Declinação Magnética
 A diferença angular entre a direção do polo geográfico e a direção indicada pela bússola recebe o nome de declinação magnética. Essa declinação muda de acordo com o local onde estamos na superfície do planeta e muda também ao longo do tempo.
@@ -36,7 +39,9 @@ A Divisão de Atividades Educacionais agradece imensamente ao Prof. Constantino 
 ### Magnetismo Terrestre
 #### Botões de Tela
 ##### Gráfico do Mapa
-Declinacao Inclinacao Intensidade
+Declinacao
+Inclinacao
+Intensidade
 Esse botão permite gerar as Cartas Magnéticas de Intensidade, Declinação,
     Inclinação do campo magnético e suas variações seculares,
     respectivamente.
@@ -49,9 +54,14 @@ As imagens abaixo mostram exemplos de alguns dos resultados
     valor do ângulo é mostrado no centro do símbolo da Rosa dos Ventos. No
     caso da Intensidade ou Inclinação Magnética (imagem da direita), um
     símbolo indica o local escolhido pelo usuário.
+![Imagem](assets/magnetismo-terrestre/magnetismo-ajuda-1e2.png)
+
 Veja abaixo um clipe que explica como encontrar o Norte Geográfico Verdadeiro a partir da
     correção da Declinação Magnética usada em uma Bússola.
-Data
+<iframe class="embed-responsive-item" src="https://www.youtube.com/embed/J5bzSPJc5G8?rel=0&amp;nologo=1&amp;showinfo=0">
+</iframe>
+
+#### Data
 No calendário , a Data é alterada clicando-se sobre ela. O Ano é alterado
     clicando-se sobre o Mês . Os intervalos dos anos são alterados clicando-se
     sobre o Ano . Clicando-se nas setas esquerda ou direita é possível mudar os
@@ -64,6 +74,8 @@ Esta função permite ao usuário conhecer os resultados realizando "cliques"
     com o botão esquerdo do Mouse sobre as curvas de nível ou qualquer ponto do mapa. Ao utilizar dispositivos móveis, o usuário
     poderá ver os resultados a partir do TOQUE na tela.
 São exemplos desses resultados:
+![Imagem](assets/magnetismo-terrestre/magnetismo-ajuda-3.png)
+
 Em todos os resultados as coordenadas geográficas e os ângulos são expressos em
     graus (°), minutos (') e segundos (") de arco. O valor das componentes da
     Intensidade é dado em nT (nano Tesla). O Tesla (símbolo T) é a unidade usada no

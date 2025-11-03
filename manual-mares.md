@@ -9,6 +9,8 @@ Historicamente, a previsão numérica dos níveis das marés, utilizando-se a M�
 Como mostra a figura abaixo, antes de decidir navegar por um certo local, data e hora, é necessário observar que, em qualquer instante, a profundidade (C) é igual a sondagem apresentada na Carta Náutica (D) adicionada à altura da maré (E): C=D+E
 A distância vertical (B), medida entre a quilha do navio e o fundo do mar, somada ao calado (A), dará a profundidade (C): C=B+A
 O ecobatímetro é um aparelho de sondagem, instalado na superfície do mar, que mede o intervalo de tempo decorrido entre a emissão e recepção de um sinal sonoro. Conhecido o tempo e a velocidade de propagação do sinal sonoro, calcula-se a distância.
+![Imagem](assets/mares/mares-sobre.png)
+
 A distância (E) é fornecida pela Tábua de Maré e a distância (D) é fornecida pela Carta Náutica de cada local.
 ##### Nível de Redução (NR)
 O Nível de Redução é uma média de marés baixas observadas durante um certo período. Pode ser também definido como um nível tão baixo que a maré, em situações normais, não fique abaixo dele. Cada porto ou região tem a sua média de Nível de Redução, atualizado periodicamente utilizando-se os marégrafos.
@@ -26,7 +28,8 @@ Quadratura .
 É importante notar que o bulbo contrário ao da maré oceânica é formado pelas
 diferenças na aceleração da gravidade da Lua e do Sol e pelo fato de que essa força
 gravitacional não é suficiente para remover a água do planeta.
-Saiba mais em: https://pt.wikipedia.org/wiki/Maré
+Saiba mais em:
+https://pt.wikipedia.org/wiki/Maré
 
 ## Dicas de uso
 
@@ -43,7 +46,8 @@ Este botão permite ligar ou desligar a opção de visualização dos vetores qu
 Escala da Forma da Maré
 Ao deslizar este botão, modifica-se a representação visual da forma da Maré.
 Este botão visualiza o sistema Terra-Sol-Lua em destaque. Este modo permite aproximar ou afastar a imagem. Quando o botão é ativado, a imagem é vista de cima. Com o botão desativado, ela é vista de perfil.
-Passagem do Tempo 1
+Passagem do Tempo
+1
 A função deste botão é acelerar e desacelerar o tempo, permitindo assim a visualização do fenômeno para vários dias contínuos. O movimento também pode ser interrompido a qualquer momento, bastando para isso um clique.
 Os botões mudam o tom de sua cor quando são ligados ou desligados.
 #### Funções do Mouse

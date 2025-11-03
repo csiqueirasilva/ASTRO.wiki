@@ -44,18 +44,24 @@ No calendário , a Data é alterada clicando-se sobre ela. O Ano é alterado
     intervalos (décadas). Note que esses sucessivos cliques permitem ao
     usuário avançar ou regredir rapidamente no tempo. O modelo utilizado
     nesse programa permite regredir até o ano de 1900.
-Declinação Inclinação Intensidade
+Declinação
+Inclinação
+Intensidade
 Opção de escolha para gerar as Cartas Magnéticas de Declinação, Inclinação e Intensidade do campo magnético.
 Após escolher uma das opções, o usuário deve "clicar" sobre o botão:
 Gerar Arquivo de Carta para o Brasil
 O arquivo "dados-magneticos.pdf" é gerado e automaticamente realizado
 uma cópia (download). A carta magnética é gerada para todo o território
 brasileiro e para a data escolhida pelo usuário. Ver o exemplo abaixo:
+![Imagem](assets/linhas-de-forca/linhas-de-forca-ajuda-1.png)
+
 Dados Magnético por Data e Local
 A função deste botão é gerar todos os parâmetros do Campo Magnético
     para um determinado local definido pelo usuário. São eles: Declinação (D),
     Inclinação (I), Intensidade horizontal (H), as componentes Norte (X), Leste (Y) e Vertical (Z),
     a Intensidade Total (F) e a Variação Secular desses parâmetros. Ver exemplo a seguir:
+![Imagem](assets/linhas-de-forca/linhas-de-forca-ajuda-2.png)
+
 ### Vento Solar
 O programa também permite ao usuário realizar uma simulação do Vento Solar e
 uma visualização desse fenômenio sobre o campo magnético da Terra.
