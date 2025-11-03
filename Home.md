@@ -1,21 +1,11 @@
-# 🛰️ ASTRO (.NET) — Wiki do Projeto
+# ASTRO — Wiki do Projeto
 
-Bem-vindo ao espaço de documentação colaborativa do projeto ASTRO. Este wiki acompanha a migração do sistema legado (Spring Boot 1.3 / Java 8) para ASP.NET Core 8. Aqui reunimos uma visão geral do produto, decisões arquiteturais, processos operacionais e guias para contribuição.
+Bem-vindo. Utilize o índice abaixo para navegar pelas seções, de acordo com o modelo sugerido para documentação de projetos (inf2102/PUC-Rio).
 
-Use o índice abaixo como ponto de partida e, ao contribuir, mantenha o padrão de seções descrito em cada página.
+1. [Breve Descrição](01-Breve-Descricao.md)
+2. [Visão de Projeto](02-Visao-de-Projeto.md)
+3. [Cenários de Utilização](03-Cenarios-de-Utilizacao.md)
+4. [Documentação Técnica do Projeto](04-Documentacao-Tecnica-do-Projeto.md)
+5. [Manual de Utilização para Usuários Contemplados](05-Manual-de-Utilizacao.md)
 
-## 📚 Índice
-
-1. [Visão Geral e Objetivos](01-Visao-Geral.md)
-2. [Arquitetura e Migração](02-Arquitetura.md)
-3. [Guia de Contribuição](03-Guia-de-Contribuicao.md)
-4. [Backlog e Roadmap](04-Backlog.md)
-5. [Referências e Anexos](05-Referencias.md)
-
----
-
-> ℹ️ **Como publicar no GitHub Wiki**
->
-> 1. Copie os arquivos de `docs/wiki` para o repositório do GitHub (aba “Wiki”) respeitando o mesmo nome/título.  
-> 2. Atualize links relativos conforme necessário.  
-> 3. Revise ortografia e formato Markdown antes de subir alterações.
+> ℹ️ As páginas são mantidas no submódulo `docs/wiki` (ASTRO.wiki). Após editar, execute `git add/commit/push` dentro do submódulo para publicar no GitHub Wiki.
