@@ -84,3 +84,52 @@ dotnet test
 ```
 - Imagem base sugerida: `mcr.microsoft.com/dotnet/sdk:8.0` com instalação adicional de DISLIN, BellSoft JDK 8, Maven e libs Fortran.
 - Ambiente de desenvolvimento (devcontainer) replica dependências de produção.
+
+## 3.8 Execução em Contêiner e Deploy
+- **Assets oficiais:** o diretório `devops/` contém o `Dockerfile` multi-stage (build em `mcr.microsoft.com/dotnet/sdk:8.0`, runtime em `mcr.microsoft.com/dotnet/aspnet:8.0`) e um `docker-compose.yml` com serviço único chamado `astro-web`.
+- **Uso local (Development):**
+  ```bash
+  cd devops
+  docker compose up --build
+  ```
+  No compose atual o serviço roda diretamente com `ASPNETCORE_ENVIRONMENT=Production`, expondo a porta interna `8080`
+  para `http://localhost:16160` no host e registrando o contêiner como `astro-web`.
+- **Simular produção:** sobrescreva a variável antes de subir o serviço.
+  ```bash
+  cd devops
+  ASPNETCORE_ENVIRONMENT=Production docker compose up --build
+  ```
+  O binário publicado é o mesmo; o que muda são as configurações carregadas via `appsettings.<Environment>.json`.
+- **Publicação futura para um registry:** após garantir que a stack compila, gere a imagem manualmente e publique no repositório desejado (exemplo com GitHub Container Registry).
+  ```bash
+  # Autenticar no registry (uma vez)
+  echo "$GHCR_PAT" | docker login ghcr.io -u <github-user> --password-stdin
+
+  # Build de produção usando o Dockerfile oficial
+  docker build -f devops/Dockerfile -t ghcr.io/<org>/astro-web:$(git rev-parse --short HEAD) .
+
+  # (Opcional) marcar como latest
+  docker tag ghcr.io/<org>/astro-web:$(git rev-parse --short HEAD) ghcr.io/<org>/astro-web:latest
+
+  # Push
+  docker push ghcr.io/<org>/astro-web:$(git rev-parse --short HEAD)
+  docker push ghcr.io/<org>/astro-web:latest
+  ```
+  A mesma estratégia vale para outros registries (ECR, ACR, Docker Hub); basta ajustar `docker login`, o nome da imagem e, se necessário, usar `docker compose -f devops/docker-compose.yml build astro-web` para reutilizar o mesmo contexto/target.
+- **Persistência de chaves ASP.NET Data Protection:** para evitar o warning
+  `Storing keys in a directory '/root/.aspnet/DataProtection-Keys' that may not be persisted...` o compose monta o volume
+  nomeado `astro-data-protection` em `/root/.aspnet/DataProtection-Keys`. Em ambientes orquestrados, mantenha esse volume
+  (ou um backend dedicado como Redis/Azure Key Vault) para que cookies e tokens criptografados continuem válidos após
+  recriar o contêiner.
+- **Dataset obrigatório:** o Dockerfile valida a presença de `dotnet/Astro.Web/Data/galilean_ephemeris.bin` logo após o
+  `dotnet publish`. Gere o arquivo com `python3 scripts/build_jovian_ephemeris.py` antes de executar `docker compose up`
+  ou o build falhará com `FileNotFoundException`, evitando que a aplicação suba sem as efemérides.
+- **Executáveis científicos incluídos:** durante o build containerizado um estágio dedicado compila `CARTA.f` com gfortran,
+  instala o runtime do DISLIN (via `.deb` versionado em `external-dependencies/declinacao-magnetica`) junto com as
+  dependências nativas (`libgfortran5`, `libquadmath0`, `libxm4`, etc.) e copia todo o diretório resultante para
+  `/opt/declinacao-magnetica`. Isso garante que o binário `gerar` e seus arquivos `.DAT` estejam acessíveis ao serviço
+  `CliMagneticPdfService`, sem exigir steps manuais após o deploy.
+- **Reverse proxy pronto:** o pipeline ASP.NET chama `UseForwardedHeaders()` logo após `UseHsts()` e limpa as listas
+  padrão de proxies conhecidos. Assim o aplicativo respeita `X-Forwarded-For`/`X-Forwarded-Proto` enviados pelo seu
+  load balancer (Nginx, Traefik, ALB). Ao implantar atrás de um proxy restrito, adicione os IPs de confiança em
+  `ForwardedHeadersOptions` para evitar spoofing.
