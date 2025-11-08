@@ -24,7 +24,10 @@ ASTRO.Net.sln
  └─ tests/Astro.Web.Tests (paridade HTML, futuros testes de API)
 ```
 - `TemplateResolver` expande templates Thymeleaf, removendo dependência direta do motor original.
-- Static files combinam `wwwroot` com `src/main/resources/static` via `CompositeFileProvider`.
+- Static files combinam `wwwroot` com `dotnet/Astro.Web/LegacyStatic` via `CompositeFileProvider`.
+
+### 3.2.1 Código Java legado
+Todo o código-fonte Java e os artefatos Maven que deram origem ao portal Spring Boot foram preservados somente para referência histórica. Eles foram movidos para `external-dependencies/prior-java-version/` (contendo `pom.xml`, `src/main/resources/java`, `gfx/`, `imgs/`, `orbitas/` e demais recursos gráficos usados pela aplicação antiga). O novo backend .NET não compila nem distribui esses arquivos; qualquer consulta ao legado deve ser feita diretamente nesse diretório arquivado.
 
 ## 3.3 Histórico Tecnológico
 - **1987 – versão FORTRAN:** sub-rotinas em linha de comando atendiam pesquisadores com cálculos astronômicos básicos.
@@ -50,7 +53,7 @@ ASTRO.Net.sln
    ⚠️ Testes e execução local falharão com `FileNotFoundException` caso `bin/Debug/net8.0/Data/galilean_ephemeris.bin` não exista; a solução é repetir o `dotnet build` (ou `dotnet publish`) depois de gerar/copiar o dataset.
 
 ### 3.4.2 Eventos Galileanos: do JEVENT ao JSON estático
-O portal Java original calculava os fenômenos de Io, Europa, Ganímedes e Calisto “on demand” chamando o executável **JEVENT** (vide `src/main/resources/static/lib/jupiter-satellite-events-json/src/JEVENT.CPP`). Esse programa em C++ é uma reescrita direta do algoritmo descrito por Jean Meeus para predição de trânsitos, eclipses e ocultações das luas galileanas. Em tempo de execução, o backend fornecia a data inicial em UTC, o JEVENT integrava as equações de movimento publicadas por Lieske et al. e devolvia a lista completa de entradas `{início, fim, tipo}` que eram imediatamente renderizadas no front-end.
+O portal Java original calculava os fenômenos de Io, Europa, Ganímedes e Calisto “on demand” chamando o executável **JEVENT** (vide `dotnet/Astro.Web/LegacyStatic/lib/jupiter-satellite-events-json/src/JEVENT.CPP`). Esse programa em C++ é uma reescrita direta do algoritmo descrito por Jean Meeus para predição de trânsitos, eclipses e ocultações das luas galileanas. Em tempo de execução, o backend fornecia a data inicial em UTC, o JEVENT integrava as equações de movimento publicadas por Lieske et al. e devolvia a lista completa de entradas `{início, fim, tipo}` que eram imediatamente renderizadas no front-end.
 
 No modelo atual, o pipeline foi “congelado” e executado offline: o mesmo JEVENT gera, de uma só vez, os arquivos `lib/jupiter-satellite-events-json/export/<ano>.json`, cada um contendo os eventos do ano inteiro em formato Epoch (ms desde 1970-01-01). O front-end simplesmente carrega o JSON correspondente e filtra os registros visíveis para a longitude/latitude selecionadas, sem recalcular a dinâmica das luas no navegador. Essa mudança reduz a dependência de um binário externo em produção e padroniza os resultados científicos (todos os ambientes consomem exatamente os mesmos valores pré-validados). Em resumo, o algoritmo astronômico continua sendo o Meeus/Lieske do JEVENT, mas sua execução passou do caminho “online por requisição” para a etapa de build, com os dados serializados e servidos como ativos estáticos.
 
