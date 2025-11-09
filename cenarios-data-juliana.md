@@ -4,4 +4,4 @@
 Historiadores analisam correspondência de observatórios antigos. Ao digitar datas gregorianas registradas nas cartas, o módulo retorna os valores julianos, simplificando o cálculo de intervalos entre observações.
 
 ## Cenário Negativo
-Quando um pesquisador tenta converter uma data inexistente, como 31 de fevereiro, o sistema recusa a entrada e destaca o campo, pois exige datas válidas para efetuar a conversão.
+O usuário que deseja converter múltiplos valores de datas do calendário gregoriano em data juliana em uma só operação não conseguirá, dado que a interface só suporta uma conversão por vez.

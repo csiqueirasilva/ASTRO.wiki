@@ -32,15 +32,26 @@ Todo o código-fonte Java e os artefatos Maven que deram origem ao portal Spring
 ## 3.3 Histórico Tecnológico
 - **1987 – versão FORTRAN:** sub-rotinas em linha de comando atendiam pesquisadores com cálculos astronômicos básicos.
 - **2015 – portal Java/Spring:** reescrita completa em Java 8 com Spring Boot 1.3 e Thymeleaf, oferecendo interface web e orquestrando os executáveis científicos (DISLIN, tábuas de marés).
-- **2025 – migração .NET 8:** backend reimplementado em ASP.NET Core; o `TemplateResolver` preserva o markup legado enquanto os componentes Fortran continuam a ser utilizados para cálculos especializados.
+- **2025 – migração .NET 8:** backend reimplementado em [ASP.NET Core](https://dotnet.microsoft.com/en-us/apps/aspnet); o `TemplateResolver` preserva o markup legado enquanto os componentes Fortran continuam a ser utilizados para cálculos especializados.
 
 ## 3.4 Processos Científicos Integrados
-- **Magnetismo Terrestre:** executável `/opt/declinacao-magnetica/gerar` (DISLIN). Requer `libdislin.so.11`, `libgfortran5`, `libquadmath0`. Serviço orquestra criação de PDF temporário.
-- **Marés:** scraping HTML (AngleSharp) para obter listas de portos e tábuas.
-- **Satélites de Júpiter:** os vetores não são mais integrados “ao vivo”. Um dataset local (`dotnet/Astro.Web/Data/galilean_ephemeris.bin`) armazena posições/velocidades cartesianas em relação ao baricentro de Júpiter, amostradas a cada 6 h entre 1900‑01‑01 e 2100‑12‑31. O serviço `LocalJovianEphemerisService` carrega essa tabela e aplica interpolação cúbica de Hermite para responder ao endpoint `/horizons/jupiter-satellites-model`, preservando o contrato JSON (`op = "CARTESIAN"`).
+
+##### Magnetismo Terrestre 
+
+Executável `/opt/declinacao-magnetica/gerar` (DISLIN). Requer `libdislin.so.11`, `libgfortran5`, `libquadmath0`. Serviço orquestra criação de PDF temporário.
+
+##### Marés
+
+Scraping HTML (AngleSharp) para obter listas de portos e tábuas.
+
+##### Satélites de Júpiter
+
+Os vetores não são mais integrados “ao vivo”. Um dataset local (`dotnet/Astro.Web/Data/galilean_ephemeris.bin`) armazena posições/velocidades cartesianas em relação ao baricentro de Júpiter, amostradas a cada 1h entre 01/01/2000 e 31/12/2079. Usamos como referência o equador J2000. 
+
+O serviço `LocalJovianEphemerisService` carrega essa tabela e aplica interpolação cúbica de Hermite para responder ao endpoint `/horizons/jupiter-satellites-model`, preservando o contrato JSON (`op = "CARTESIAN"`).
 
 ### 3.4.1 Geração do Dataset Galileano
-1. **Coleta** – `scripts/build_jovian_ephemeris.py` consulta a API oficial do JPL Horizons para cada lua (IDs 501‑504) em blocos de 5 anos, usando o passo `'6 h'`. O script exige acesso HTTPS e, dentro do devcontainer, desabilita a verificação de certificado porque a cadeia TLS do JPL não está pré-instalata.
+1. **Coleta** – `scripts/build_jovian_ephemeris.py` consulta a API oficial do JPL Horizons para cada lua (IDs 501‑504) e posições do Sol e Terra (IDs: 10, 399) em blocos de 5 anos, usando o passo `'1h'` - essa consulta usa o frame de referência com origem em Júpiter. O script exige acesso HTTPS e, dentro do devcontainer, desabilita a verificação de certificado porque a cadeia TLS do JPL não está pré-instalata.
 2. **Formato** – o arquivo `.bin` inicia com o número de tabelas, seguido de blocos `[moonId:int][startJD:double][stepDays:double][count:int][records…]`. Cada registro ocupa seis `float` consecutivos (`x,y,z,vx,vy,vz` em km e km/s). Um `.json` acompanhante descreve o intervalo disponível e a contagem de amostras.
 3. **Interpolação em tempo de execução** – `LocalJovianEphemerisService.Table.Sample` procura duas amostras ao redor do JD solicitado e calcula posição/velocidade contínuas via Hermite. A resposta é então convertida para AU e AU/dia na mesma escala que a versão Java utilizava.
 4. **Distribuição** – `Astro.Web.csproj` marca os arquivos como `Content Update`, garantindo cópia para `bin/<config>/net8.0/Data`. Se você clonar o repositório e executar a aplicação via `dotnet run`, certifique-se de reconstruir (`dotnet build`) após atualizar o dataset para repopular essa pasta.
@@ -57,9 +68,9 @@ O portal Java original calculava os fenômenos de Io, Europa, Ganímedes e Calis
 
 No modelo atual, o pipeline foi “congelado” e executado offline: o mesmo JEVENT gera, de uma só vez, os arquivos `lib/jupiter-satellite-events-json/export/<ano>.json`, cada um contendo os eventos do ano inteiro em formato Epoch (ms desde 1970-01-01). O front-end simplesmente carrega o JSON correspondente e filtra os registros visíveis para a longitude/latitude selecionadas, sem recalcular a dinâmica das luas no navegador. Essa mudança reduz a dependência de um binário externo em produção e padroniza os resultados científicos (todos os ambientes consomem exatamente os mesmos valores pré-validados). Em resumo, o algoritmo astronômico continua sendo o Meeus/Lieske do JEVENT, mas sua execução passou do caminho “online por requisição” para a etapa de build, com os dados serializados e servidos como ativos estáticos.
 
-## 3.5 Código e Convenções
+## 3.5 Código e Convenções durante conversão de código Java para Dotnet
 - C#: nullable habilitado, DI via construtor, logging com `ILogger`.
-- JavaScript legado mantido; alterações devem ser mínimas e documentadas.
+- JavaScript legado mantido; alterações foram mínimas e documentadas.
 - Paridade HTML: `TemplateParityTests` comparando conteúdo gerado com https://daed.on.br/astro/, com allow-list para diferenças intencionais (YouTube HTTPS, ano dinâmico “1987-YYYY”).
 
 ## 3.6 Estratégia de Testes

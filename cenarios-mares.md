@@ -1,7 +1,7 @@
 # Cenários – Marés
 
 ## Cenário Positivo
-Uma equipe de biologia marinha planeja trabalho de campo em Fernando de Noronha. Eles selecionam o porto, definem o período de observação e exportam o PDF com a tábua completa. As informações orientam o cronograma de coletas, evitando horários de maré alta perigosos para desembarque.
+Alunos do ensino fundamental desejam observar como funciona o efeito astronômico nas marés do planeta. Eles abrem o programa e ligam o diagrama de forças para observar visualmente como o movimento aparente do Sol e Lua afetam a elevação da maré no planeta.
 
 ## Cenário Negativo
-Durante a expedição, o grupo tenta atualizar os dados via notebook sem conexão ativa e recebe aviso de indisponibilidade. Eles recorrem ao PDF baixado previamente e anotam que, para regiões sem internet, o material deve ser salvo com antecedência.
+Durante a expedição, o grupo tenta entender os efeitos harmônicos de costa nas marés ao redor do planeta. A visualização do programa não contempla essa informação.

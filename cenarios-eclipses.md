@@ -1,7 +1,7 @@
 # Cenários – Eclipses Solar e Lunar
 
 ## Cenário Positivo
-Cláudio, aluno do ensino técnico, está curioso sobre o eclipse solar que ocorrerá no próximo semestre. Ele abre o módulo, navega pela linha do tempo até a data do evento e observa como a sombra percorre o globo. Ao combinar o mapa com a visualização lateral, entende por que sua cidade verá apenas um eclipse parcial e compartilha essa informação com a turma.
+Cláudio, aluno do ensino técnico, está curioso sobre qual será o próximo eclipse solar. Ele abre o módulo, clica no botão "Eclipse Solar" e o programa irá computar automaticamente quando e como será o próximo eclipse.
 
 ## Cenário Negativo
-Uma usuária tenta simular eclipses para datas muito distantes, além do intervalo coberto pelos modelos. O sistema exibe mensagem informando que não há dados para aquela data e sugere consultar eventos registrados. Ela anota a limitação para planejar futuras extensões do conteúdo em sala.
+Uma usuária tenta obter diretamente datas de eclipses para os próximos 100 anos. O programa não possui essa informação, dado que apenas computa os próximos eclipses solares e lunares a partir da data carregada em si.
