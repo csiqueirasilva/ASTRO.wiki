@@ -143,3 +143,10 @@ dotnet test
   padrão de proxies conhecidos. Assim o aplicativo respeita `X-Forwarded-For`/`X-Forwarded-Proto` enviados pelo seu
   load balancer (Nginx, Traefik, ALB). Ao implantar atrás de um proxy restrito, adicione os IPs de confiança em
   `ForwardedHeadersOptions` para evitar spoofing.
+
+## 3.9 Roadmap Técnico
+- **Frontend moderno:** reescrever gradualmente os módulos WebGL para uma aplicação organizada em React + TypeScript, mantendo Three.js para renderizações 3D, mas estruturando componentes, estado e rotas com um ecossistema atual (Webpack/Vite, ESLint, etc.). Essa etapa inclui testes automatizados de frontend (Vitest/Testing Library) para validar interações críticas e garantir paridade visual com a versão original.
+- **Compartilhamento de contratos:** consolidar os contratos JSON (ex.: `/horizons`, eventos Jupiter) em schemas TypeScript compartilhados entre frontend e backend para reduzir divergências.
+- **Testes end-to-end:** após estabilizar o novo frontend, adicionar testes de regressão (Playwright/Cypress) apontando para o backend ASP.NET, cobrindo cenários de PDF/exportação.
+- **Integração avançada no backend:** manter o backend em C# para integrar com Fortran, Python e APIs externas. Como próximos passos, expor serviços gRPC/REST para consumo por outros clientes e criar um pipeline de observabilidade (OpenTelemetry + Serilog).
+- **Estratégia de migração:** a cada módulo migrado (ex.: “Ângulo Horário”), publicar ambas as versões (legacy e React) até concluir todos os cenários; usar feature flags para alternar e coletar feedback.
