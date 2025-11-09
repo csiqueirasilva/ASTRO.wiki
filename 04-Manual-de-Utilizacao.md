@@ -1,4 +1,4 @@
-# 4. Manual de Utilização para Usuários Contemplados
+# 4. Manual de Utilização
 
 Este manual reúne instruções detalhadas para cada módulo do ASTRO. Clique em um dos itens abaixo para acessar o guia completo.
 
