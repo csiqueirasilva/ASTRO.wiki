@@ -77,7 +77,6 @@ No modelo atual, o pipeline foi “congelado” e executado offline: o mesmo JEV
 - **Paridade HTML:** `TemplateParityTests` comparam seções da página com a versão em produção. Diferenças intencionais (vídeo do YouTube em HTTPS, ano dinâmico “1987-YYYY”) são normalizadas durante a validação.
 - **Ephemeris joviana:** o serviço local utiliza elementos keplerianos; testes conferem limites de datas e formato (`HorizonsResultCollection`). Valores de referência coletados quando a API Horizons estava disponível orientam a revisão numérica.
 - **Magnetismo (DISLIN):** execução do binário Fortran é monitorada por logs; testes de fumaça verificam geração de PDFs e dependências (`libgfortran`, `libquadmath`).
-- **Próximos passos:** incluir regressões automatizadas para `/tabua-mares` e `/csv` com fixtures estáveis.
 
 ## 3.7 Build e Execução
 ```bash
