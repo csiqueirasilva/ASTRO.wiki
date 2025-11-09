@@ -1,68 +1,35 @@
 # Manual – Ângulo Horário
 
-## Sobre
-
-#### Ângulo Horário
-Este sistema de coordenadas utiliza como plano fundamental ou de referência o
-Equador Celeste. A coordenada a ser determinada ao longo do equador é o ângulo
-horário (H) e a declinação (δ).
-Um ângulo horário de 0 horas indica que o astro se encontra exatamente sobre o
-    meridiano do lugar.
-Ângulo Horário (H) é medido sobre o equador celeste, com origem no
-meridiano local e fim no meridiano do astro. Varia entre -12h e +12h. Quando
-o astro está a Leste, o sinal é negativo. Quando o astro está a Oeste, o sinal é
-positivo.
-Declinação (δ) , ângulo medido sobre o meridiano do astro, com origem no
-    equador celeste e fim no astro. A declinação varia entre -90° e +90°.
-#### Saiba mais em:
-https://pt.wikipedia.org/wiki/Ângulo_Horário
-#### Tempo Sideral
-É definido como o ângulo horário, medido em horas, do ponto vernal até uma
-determinada longitude local (Observador). O Tempo Sideral auxilia nas observações
-dos corpos celestes, determinando quando o astro irá passar no meridiano local.
-Ponto Vernal ou Ponto de Áries ou Ponto Gama (γ) é o ponto de interseção entre
-    o plano do equador celeste e o plano da órbita do Sol (Plano da Eclíptica).
-#### Saiba mais em:
-https://pt.wikipedia.org/wiki/Tempo_sideral
-
 ## Dicas de uso
 
-#### Ângulo Horário
-Tomamos como exemplo as coordenadas de Alpha Centauri (ascensão reta
-    (α)=14h 39m 37s e declinação (δ)=-60° 50' 02").
-O Equador Celeste ou de referência, utilizado neste programa, é o da época 1 de janeiro de 2000 às 12h, também
-    conhecido como J2000.
-Veja o exemplo
-#### Saiba mais em:
-https://pt.wikipedia.org/wiki/Alpha_Centauri
-#### Botões de Tela
-Inserir Dados
-Permite inserir a Ascensão Reta de um corpo celeste e a Longitude Local.
-    Com esses parâmetros visualiza-se o Ângulo Horário, Tempo Sideral Local
-    e para o Meridiano de Greenwich.
-Nutação
-Precessão
-Translação
-Rotação
-Ao clicar em algum desses botões a ação é realizada. O botão muda o tom de
-    sua cor quando é acionado. Para fins didáticos e de percepção de cada
-    movimento, pode-se ligar e desligar individualmente cada botão ou fazer
-    uma combinação deles. Assim os movimentos podem ser melhor
-    explorados e compreendidos.
-No caso do Ângulo Horário o botão Rotação é que permitirá a sua
-    visualização de seu incremento com o passar do movimento (a haste do Ângulo Horário marca o seu valor no círculo interno de números).
-O botão Rotação também permite visualizar o incremento do Tempo Sideral (Local e em Greenwich) com o passar do movimento (suas hastes respectivas marcam o seu valor no círculo externo de números).
-1
-Este botão permite visualizar os movimentos em diversas velocidades. Note
-    que os movimentos não obedecem a uma escala real, mas sim àquela
-    estabelecida pelo usuário.
-No caso do Ângulo Horário o intervalo de velocidade foi estendido até 50 para que os outros movimentos de Nutação, Precessão e Translação sejam
-    percebidos.
-#### Funções do Mouse
-- Botão Esquerdo: com este botão pode-se deslocar (rotação) a imagem do
-        sistema.
-- Botão de rolagem: o programa permite aproximar ou afastar a imagem,
-        bastando para isso girar este botão.
+### Passo a passo
+1. Clique em **Inserir Dados** e informe ascensão reta e longitude local do astro que deseja estudar (ex.: α = 14h 39m 37s, δ = -60° 50' 02" para Alpha Centauri).
+2. Ajuste a data/hora conforme necessário; o aplicativo utiliza o equador de referência J2000, portanto qualquer alteração será refletida imediatamente no modelo.
+3. Ative os botões de movimento (Nutação, Precessão, Translação, Rotação) individualmente para observar cada componente ou combine-os para comparar efeitos.
+4. Use o controle de velocidade para acelerar ou desacelerar a simulação até 50×, permitindo acompanhar o crescimento do ângulo horário e do tempo sideral.
 
-#### Resultados
-Os resultados são mostrados no canto superior esquerdo da tela.
+### Controles principais
+- **Inserir Dados** – calcula Ângulo Horário e Tempo Sideral (local e Greenwich) para os parâmetros inseridos.
+- **Nutação / Precessão / Translação / Rotação** – cada botão liga o movimento correspondente; o botão aceso indica que animação está ativa.
+- **Rotação** – destaca a haste do Ângulo Horário no círculo interno e, simultaneamente, as hastes do Tempo Sideral no círculo externo.
+- **Velocidade** – define a rapidez da animação, útil para perceber movimentos lentos como Nutação e Precessão.
+
+### Interação com o mouse
+- **Botão esquerdo:** gira o sistema para observar os movimentos de diferentes ângulos.
+- **Scroll:** aproxima ou afasta o modelo conforme gira a roda do mouse.
+
+### Resultados
+Os valores numéricos de Ângulo Horário e Tempo Sideral são exibidos no canto superior esquerdo da tela. Observe-os enquanto alterna os botões para perceber como cada movimento influencia as medidas.
+
+## Sobre
+
+### Conceitos principais
+O sistema de Ângulo Horário utiliza o Equador Celeste como plano fundamental. O ângulo horário (H) é medido sobre o equador desde o meridiano local até o meridiano do astro e varia de -12h (Leste) a +12h (Oeste). A declinação (δ) é medida ao longo do meridiano do astro, entre o equador e o próprio astro, variando de -90° a +90°.
+
+### Tempo Sideral
+Tempo Sideral é o ângulo horário do ponto vernal em relação ao observador. Ele auxilia na previsão de quando um astro cruza o meridiano local. O ponto vernal (ou Ponto Gama) é a interseção entre o equador celeste e a eclíptica.
+
+### Referências
+- [Ângulo Horário](https://pt.wikipedia.org/wiki/%C3%82ngulo_Hor%C3%A1rio)
+- [Tempo sideral](https://pt.wikipedia.org/wiki/Tempo_sideral)
+- [Alpha Centauri](https://pt.wikipedia.org/wiki/Alpha_Centauri)

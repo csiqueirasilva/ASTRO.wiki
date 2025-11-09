@@ -1,32 +1,29 @@
 # Manual – Coordenadas Equatoriais
 
-## Sobre
-
-#### Sistema Equatorial de Coordenadas
-O Sistema equatorial de coordenadas celeste utiliza como plano fundamental ou
-    plano de referência o Equador Celeste. Suas coordenadas são a ascensão reta e
-a declinação .
-O sistema equatorial é fixo na esfera celeste e, portanto, suas coordenadas não
-dependem do lugar e instante de observação. A ascensão reta e a declinação de um
-astro permanecem praticamente constantes por longos períodos de tempo.
-Ascensão Reta ( α ): ângulo medido sobre o equador celeste, com origem no
-Ponto Vernal e fim no meridiano do astro. A ascensão reta varia entre 0h e
-24h aumentando para leste.
-Declinação ( δ ): ângulo medido sobre o meridiano do astro, com origem no
-equador celeste e fim no astro. A declinação varia entre -90° e +90°.
-Ponto Vernal ou Ponto de Áries ou Ponto Gama ( γ ) é o ponto de interseção
-entre o plano do equador celeste e a trajetória aparente do Sol ou plano de
-sua órbita (Eclíptica).
-#### Saiba mais em:
-https://pt.wikipedia.org/wiki/Sistema_equatorial_de_coordenadas
-
 ## Dicas de uso
 
-#### Sistema Equatorial de Coordenadas
-Tomamos como exemplo as coordenadas de Sirius (ascensão reta (α)= 06h 45m 09s
-    e declinação (δ)= -16° 42' 58"), a estrela mais brilhante no céu noturno.
-O Equador Celeste ou de referência, utilizado neste programa, é o da época 1 de janeiro de 2000
-    às 12h, também conhecido como J2000.
-Veja o exemplo
-#### Saiba mais em:
-https://pt.wikipedia.org/wiki/Sirius
+### Passo a passo
+1. Preencha os campos de ascensão reta e declinação (ex.: Sirius – α = 06h 45m 09s, δ = -16° 42' 58").
+2. Clique em **Inserir Dados** para posicionar o astro no plano equatorial J2000.
+3. Utilize o controle de data/hora para visualizar como o meridiano local intercepta o equador celeste.
+
+### Visualização
+- Ative/desative o plano do equador celeste para comparar com outros sistemas.
+- Use zoom e rotação para destacar meridianos específicos e compreender o posicionamento absoluto do astro.
+
+### Resultados
+Os valores preenchidos e derivados (ex.: conversão para outros sistemas) aparecem no painel lateral, permitindo copiar diretamente para cálculos adicionais.
+
+## Sobre
+
+### Sistema equatorial
+O sistema equatorial usa o Equador Celeste como plano de referência e possui duas coordenadas: ascensão reta (α) e declinação (δ). Como é fixo na esfera celeste, essas coordenadas não dependem da localização do observador e mudam lentamente ao longo do tempo.
+
+### Conceitos relacionados
+- **Ascensão reta (α):** ângulo medido sobre o equador a partir do ponto vernal (0h) aumentando para leste até 24h.
+- **Declinação (δ):** ângulo medido no meridiano do astro entre o equador e o próprio astro (–90° a +90°).
+- **Ponto vernal (γ):** interseção entre equador celeste e eclíptica.
+
+### Referências
+- [Sistema equatorial de coordenadas](https://pt.wikipedia.org/wiki/Sistema_equatorial_de_coordenadas)
+- [Sirius](https://pt.wikipedia.org/wiki/Sirius)

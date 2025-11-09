@@ -1,25 +1,25 @@
 # Manual – Calendário Gregoriano
 
-## Sobre
-
-##### Calendário Gregoriano
-
-<p align="center"><img src="assets/calendario-gregoriano/Gregory_XIII.jpg" alt="Imagem" /></p>
-
-Papa Gregório XIII (1502-1585)
-Este calendário, utilizado até os dias de hoje, foi reformulado pelo Papa Gregório XIII
-em 1582. A reforma do Calendário Juliano, proposta por Gregório XIII, foi realizada
-uma vez que foram identificados pequenos ajustes a serem feitos no ano civil e ano
-solar devido ao movimento orbital da Terra em torno do Sol.
-O Calendário Gregoriano é utilizado em todos os países ocidentais. No entanto, um
-grande número de países asiáticos e alguns africanos não utilizam esta forma de
-contagem de tempo.
-##### Saiba mais
-https://pt.wikipedia.org/wiki/Calend%C3%A1rio_gregoriano
-
 ## Dicas de uso
 
-##### Exemplo
-A partir da Data Juliana obter a Data Gregoriana.
+### Passo a passo
+1. Informe a data em formato juliano no campo principal.
+2. Clique em **Converter** para gerar a data gregoriana correspondente.
+3. Reveja o resultado na tabela e copie-o para seus registros ou cálculos subsequentes.
 
-<p align="center"><img src="assets/calendario-gregoriano/ajuda-calendariogregoriano.gif" alt="Imagem" /></p>
+### Dicas práticas
+- Utilize o botão **Hoje** para preencher automaticamente com a data atual.
+- Sempre confirme o fuso horário configurado no sistema antes de comparar com registros históricos.
+
+### Exemplo ilustrativo
+![Tela de conversão de calendário gregoriano](assets/calendario-gregoriano/ajuda-calendariogregoriano.gif)
+
+## Sobre
+
+### Calendário gregoriano
+![Papa Gregório XIII](assets/calendario-gregoriano/Gregory_XIII.jpg)
+
+O calendário gregoriano, instituído pelo Papa Gregório XIII em 1582, corrigiu a defasagem acumulada no calendário juliano entre o ano civil e o ano solar. Hoje é adotado em todo o mundo ocidental e por grande parte dos países, embora alguns calendários civis locais ainda coexistam em nações asiáticas e africanas.
+
+### Referências
+- [Calendário gregoriano](https://pt.wikipedia.org/wiki/Calend%C3%A1rio_gregoriano)

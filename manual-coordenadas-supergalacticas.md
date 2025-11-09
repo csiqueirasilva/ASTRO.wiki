@@ -1,26 +1,21 @@
 # Manual – Coordenadas Supergalácticas
 
-## Sobre
-
-#### Sistema Supergaláctico de Coordenadas
-Supergaláticas são coordenadas em um sistema esférico que foi concebido para ter seu
-equador alinhado com o plano supergalático, uma grande estrutura no universo local
-formada pela distribuição preferencial de aglomerados de galáxias próximas (como o
-Aglomerado de Virgem, o Grande Atrator e o Complexo de Superaglomerados PeixesBaleia).
-Longitude supergalática (L) e Latitude supergalática (B) são geralmente
-indicados por SGB e SGL. A origem de contagem da Longitude supergalática é
-definida pela intersecção do plano supergalático com o plano galáctico.
-#### Saiba mais em:
-https://pt.wikipedia.org/wiki/Sistema_supergaláctico_de_coordenadas
-
 ## Dicas de uso
 
-#### Sistema Supergaláctico de Coordenadas
-O aglomerado de Virgem com suas coordenadas (ascensão reta (α)=12h 27m 00s e
-    declinação (δ)=+12° 43' 0"), são usadas para o exemplo desta transformação de
-    coordenadas.
-O Equador Celeste ou de referência, utilizado neste programa, é o da época 1 de
-    janeiro de 2000 às 12h, também conhecido como J2000.
-Veja o exemplo
-#### Saiba mais em:
-https://pt.wikipedia.org/wiki/Aglomerado_de_Virgem
+### Passo a passo
+1. Informe ascensão reta e declinação do objeto (ex.: Aglomerado de Virgem – α = 12h 27m 00s, δ = +12° 43' 00").
+2. Clique em **Converter** para visualizar longitude (SGL) e latitude (SGB) supergalácticas tomando o plano supergalático como referência.
+3. Ajuste a projeção para destacar a interseção entre plano galáctico e supergalático.
+
+### Dicas práticas
+- Utilize o modo de grade para identificar rapidamente a direção do Grande Atrator e de outros superaglomerados.
+- Combine zoom e rotação para analisar como diferentes aglomerados se distribuem ao redor do plano supergalático.
+
+## Sobre
+
+### Sistema supergaláctico
+O sistema supergaláctico foi concebido para alinhar seu equador com o plano que contém a maior parte dos aglomerados de galáxias próximos (Virgem, Grande Atrator, Peixes-Baleia). A longitude supergaláctica (SGL) é medida ao longo desse plano a partir da interseção com o plano galáctico; a latitude supergaláctica (SGB) mede o afastamento perpendicular ao plano.
+
+### Referências
+- [Sistema supergaláctico de coordenadas](https://pt.wikipedia.org/wiki/Sistema_supergal%C3%A1tico_de_coordenadas)
+- [Aglomerado de Virgem](https://pt.wikipedia.org/wiki/Aglomerado_de_Virgem)

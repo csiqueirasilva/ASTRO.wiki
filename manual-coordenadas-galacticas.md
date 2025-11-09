@@ -1,29 +1,21 @@
 # Manual – Coordenadas Galácticas
 
-## Sobre
-
-#### Sistema Galáctico de Coordenadas
-Este sistema de coordenadas celestes tem como plano de referência ou fundamental
-o plano do disco da Via Láctea. Este plano é inclinado de 63° em relação ao Equador
-Celeste. O ano galáctico tem duração de 220 milhões de anos, sendo definido como
-o tempo que o Sol leva para dar uma volta completa em torno do centro da galáxia.
-Longitude galáctica (l) é a distância angular medida ao longo do plano
-galático, variando de 0° a 360° para leste a partir da direção do centro
-galático.
-Latitude galáctica (b) é a distância angular medida perpendicularmente ao
-plano galáctico, variando de -90° a +90°, respectivamente nas direções sul e
-norte.
-#### Saiba mais em:
-https://pt.wikipedia.org/wiki/Sistema_galáctico_de_coordenadas
-
 ## Dicas de uso
 
-#### Sistema Galáctico de Coordenadas
-As coordenadas da Galáxia de Andrômeda (ascensão reta (α)=00h 42m 44s e declinação
-(δ)=+41° 16' 9"), a galáxia espiral mais próxima da Via Láctea, somente 2,5 milhões
-de anos-luz da Terra, servirão como exemplo para esta transformação de coordenadas.
-O Equador Celeste ou de referência, utilizado neste programa, é o da época 1 de
-janeiro de 2000 às 12h, também conhecido como J2000.
-Veja o exemplo
-#### Saiba mais em:
-https://pt.wikipedia.org/wiki/Galáxia_de_Andrômeda
+### Passo a passo
+1. Informe ascensão reta e declinação do objeto (ex.: Galáxia de Andrômeda – α = 00h 42m 44s, δ = +41° 16' 9").
+2. Clique em **Converter** para visualizar longitude (l) e latitude (b) galácticas tomando o plano do disco galático como referência.
+3. Ajuste o controle de orientação para alinhar o plano da Via Láctea e destacar a posição relativa do objeto.
+
+### Dicas práticas
+- Ative o modo de grade galáctica para identificar rapidamente quadrantes.
+- Utilize o zoom para observar objetos próximos ao centro galáctico (l = 0°).
+
+## Sobre
+
+### Sistema galáctico
+O plano fundamental coincide com o disco da Via Láctea, inclinado 63° em relação ao Equador Celeste. A longitude galáctica (l) mede a distância angular ao longo do plano do disco (0°–360°), enquanto a latitude galáctica (b) mede o afastamento acima ou abaixo do plano (–90° a +90°). Um ano galáctico corresponde ao tempo que o Sol leva para orbitar o centro da galáxia (~220 milhões de anos).
+
+### Referências
+- [Sistema galáctico de coordenadas](https://pt.wikipedia.org/wiki/Sistema_gal%C3%A1tico_de_coordenadas)
+- [Galáxia de Andrômeda](https://pt.wikipedia.org/wiki/Gal%C3%A1xia_de_Andr%C3%B4meda)
