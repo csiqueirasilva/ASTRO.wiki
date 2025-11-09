@@ -21,7 +21,7 @@ ASTRO.Net.sln
  │   ├─ Views (TemplateWebGl.cshtml, modais)
  │   └─ wwwroot/ (css/js próprios + ponte para assets legados)
  ├─ Astro.Domain (modelos e utilitários compartilhados)
- └─ tests/Astro.Web.Tests (paridade HTML, futuros testes de API)
+ └─ tests/Astro.Web.Tests (paridade HTML, testes de API)
 ```
 - `TemplateResolver` expande templates Thymeleaf, removendo dependência direta do motor original.
 - Static files combinam `wwwroot` com `dotnet/Astro.Web/LegacyStatic` via `CompositeFileProvider`.
